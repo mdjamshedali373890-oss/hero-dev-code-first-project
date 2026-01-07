@@ -2,25 +2,23 @@
   margin: 0;
   padding: 0;
   box-sizing: border-box;
+  font-family: "Open Sans", sans-serif;
+  font-optical-sizing: auto;
+  color: #4b4949;
 }
 /* share style*/
 
-.font-open-sans {
-  font-family: "Open Sans", sans-serif;
-  font-optical-sizing: auto;
-  color:#4b4949 ;
-}
-.btn{
-  background-color: #FD6E0A;
+.btn {
+  background-color: #fd6e0a;
   border: none;
-  padding:18px 35px ;
+  padding: 18px 35px;
   border-radius: 5px;
   color: white;
   font-size: 20px;
   font-weight: bold;
   cursor: pointer;
 }
-#banner{
+#banner {
   margin: 66px 38px 0px 230px;
   display: flex;
   justify-content: space-between;
@@ -30,10 +28,9 @@
 header {
   background-color: #fff3f3;
   padding-top: 50px;
-  background:url('images/developer.png'),url('/images/header_bg.png') #fff3f3;
-  background-position: top left,bottom right;
-background-repeat: no-repeat;
-
+  background: url("images/developer.png"), url("/images/header_bg.png") #fff3f3;
+  background-position: top left, bottom right;
+  background-repeat: no-repeat;
 }
 /*logo + nav area style*/
 nav {
@@ -44,66 +41,99 @@ nav {
   justify-content: space-between;
   align-items: center;
 }
-.A_style{
+.A_style {
   color: rgb(221, 123, 32);
 }
-#and_style{
+#and_style {
   color: rgb(56, 162, 14);
 }
-#i_stylee{
-   color: rgb(81, 164, 247);
+#i_stylee {
+  color: rgb(81, 164, 247);
 }
-#logo_style{
-font-size: 45px;
-font-weight: bold;
-
+#logo_style {
+  font-size: 45px;
+  font-weight: bold;
 }
-.navbar_style{
+.navbar_style {
   display: flex;
   list-style-type: none;
-  gap:25px;
+  gap: 25px;
   cursor: pointer;
   align-items: center;
-
 }
-.navbar_style a{
+.navbar_style a {
   font-size: 20px;
   text-decoration: none;
   color: #474747;
 }
 /*Banner Area*/
-#banner_text{
-
+#banner_text {
   width: 585px;
   height: 262px;
 }
-#both_btn{
-display: flex;
-gap:15px;
-margin-top: 10px;
+#both_btn {
+  display: flex;
+  gap: 15px;
+  margin-top: 10px;
 }
-#banner_text h2{
-font-size: 45px;
-font-weight: 600;
-color: #474747;
-margin-bottom:5px ;
-
+#banner_text h2 {
+  font-size: 45px;
+  font-weight: 600;
+  color: #474747;
+  margin-bottom: 5px;
 }
-#banner_text h1{
+#banner_text h1 {
   font-size: 50px;
-font-weight:bold;
-color:rgb(23, 21, 21);
-margin-bottom:20px ;
+  font-weight: bold;
+  color: rgb(23, 21, 21);
+  margin-bottom: 20px;
 }
-#banner_text p{
+p {
   font-size: 18px;
   color: #757575;
-  line-height:30px;
-margin-bottom:20px ;
+  line-height: 30px;
+  margin-bottom: 20px;
 }
 .banner_image img {
-max-width: 585px;
-vertical-align: middle;
+  max-width: 585px;
+  vertical-align: middle;
+}
+/*about information*/
+.About_Me_section {
+  background-color: #fff3f3;
+  padding: 0px 150px;
+}
+.about_infomation_container {
+  background-color: #fff3f3;
+  padding: 100px 150px;
+  font-family: "Open Sans", sans-serif;
+  font-optical-sizing: auto;
+  text-align: center;
+}
+.personal_info {
+  display: flex;
+  justify-content: space-around;
+}
+.about_infomation h3 {
+  font-weight: 800;
+}
+.personal_info h5 {
+  color: #8c8a8a;
+}
+.my_work{
+text-align: center;
+  padding: 0px 340px 45px 340px;
 
 }
 
+/*js react mongo node style*/
+.work_ex_card{
+  width: 267px;
+  height: 377px;
+}
+.my_work_ex{
+  display: flex;
+  justify-content: space-between;
+  padding: 0px 150px 0px 150px;
+  gap: 40px;
+}
