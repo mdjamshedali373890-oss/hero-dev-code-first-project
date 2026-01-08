@@ -29,7 +29,7 @@ header {
   background-color: #fff3f3;
   padding-top: 50px;
   background: url("images/developer.png"), url("/images/header_bg.png") #fff3f3;
-  background-position: top left, bottom right;
+  background-position: 23px 38px, bottom right;
   background-repeat: no-repeat;
 }
 /*logo + nav area style*/
@@ -120,46 +120,61 @@ p {
 .personal_info h5 {
   color: #8c8a8a;
 }
-.my_work{
-text-align: center;
+.my_work {
+  text-align: center;
   padding: 0px 340px 45px 340px;
-
 }
 
 /*js react mongo node style*/
-.work_ex_card{
+.work_ex_card {
   width: 267px;
   height: 377px;
 }
-.my_work_ex{
+.my_work_ex {
   display: flex;
   justify-content: space-between;
   padding: 0px 150px 0px 150px;
   gap: 40px;
 }
-.education_and_ex_section
-{
- text-align: center;
+.education_and_ex_section {
+  text-align: center;
 }
-.education_and_experience{
-display: flex;
-justify-content: space-between;
-text-align: left;
-padding: 80px 150px 0px 150px;
-
+.education_and_experience {
+  display: flex;
+  justify-content: space-between;
+  text-align: left;
+  padding: 80px 150px 0px 150px;
 }
-.education_box{
-  padding: 20px 0px ;
+.education_box {
+  padding: 20px 0px;
   width: 511px;
   height: 175px;
 }
-.education_box h4{
-font-weight: bold;
-font-size: 16px;
+.education_box h4 {
+  font-weight: bold;
+  font-size: 16px;
 }
-.education_box h5{
+.education_box h5 {
   padding: 5px 0px 12px 0px;
   font-weight: 600;
-
-
+}
+footer {
+  display: flex;
+  padding: 80px 150px;
+  gap: 30px;
+}
+.Connect {
+  width: 520px;
+  padding: 0px 30px 0px 0px;
+  align-items: center;
+}
+.name_email {
+  display: block;
+  width: 200px;
+  height: 35px;
+  text-align: start;
+  margin: 10px 0px;
+}
+.Connect img {
+  padding: 0px 10px;
 }
